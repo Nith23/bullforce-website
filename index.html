@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bull Force | Operations software for security agencies</title>
+  <meta name="description" content="Know a guard is missing before your client does. Attendance, replacements, salary and billing for security agencies. Works on basic phones. Now inviting pilot agencies in Trichy.">
+  <meta name="theme-color" content="#202124">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23202124'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff6a1a'%3EBF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..100,400..800&family=Anek+Tamil:wdth,wght@75..100,400..800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top">Bull <span>Force</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#people">Who uses it</a>
+      <a href="#faq">Questions</a>
+      <a class="btn small" href="#pilot">Join the pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="intro">
+        <h1>Run your security agency without the phone calls.</h1>
+        <div>
+          <p class="lead">Know a guard is missing before your client does, fill the post in minutes, and turn attendance into salary and invoices. Guards need only a basic phone.</p>
+          <div class="actions">
+            <a class="btn" href="#pilot">Join the pilot</a>
+            <a class="btn ghost" href="#how">See how it works</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="live">
+        <figure class="board">
+          <div class="board-head">
+            <h2>Duty register, tonight's 8 PM shift</h2>
+            <p>42 sites: <b class="ok" id="n-ok">38</b> covered, <b class="warn">3</b> late, <b class="bad" id="n-bad">1</b> missing</p>
+          </div>
+          <table>
+            <thead><tr><th>Post</th><th>Guard</th><th>Supervisor</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr id="row"><td>Lakshmi Apartments</td><td id="row-note">Arun not checked in</td><td>Senthil</td><td><i class="tag bad" id="row-tag">Missing</i></td></tr>
+              <tr><td>City Hospital, Gate 2</td><td>Mohan, 12 min late</td><td>Balu</td><td><i class="tag warn">Late</i></td></tr>
+              <tr><td>KK Nagar Textiles</td><td>4 of 4 by missed call</td><td>Senthil</td><td><i class="tag ok">Present</i></td></tr>
+              <tr><td>Airport Road Warehouse</td><td>Group photo, 7:58</td><td>Kannan</td><td><i class="tag ok">Present</i></td></tr>
+            </tbody>
+          </table>
+          <p class="feed">Latest check-in: <span id="feed">Murugan at Lakshmi Apartments, missed call 8:02</span></p>
+          <figcaption>Planned design, sample data</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <figcaption>Kumar's basic phone</figcaption>
+          <div class="lcd">
+            <div data-state="0"><b>SMS BULLFC</b><p>Extra shift?<br>Lakshmi Apartments<br>Tonight 8 PM<br><br>Reply 1 = Yes<br>Reply 2 = No</p></div>
+            <div data-state="1" hidden><b>SMS BULLFC</b><p>You replied 1.<br><br>Shift is yours.<br>Give a missed call when you reach.</p></div>
+            <div data-state="2" hidden><b>Calling...</b><p>Bull Force<br>Check-in<br><br>Call ends by itself.<br>No charge.</p></div>
+          </div>
+          <div class="keys" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>What agencies told us, and what changes</h2>
+      <p class="sub">From our visits to security agencies in Trichy.</p>
+      <table class="ledger">
+        <thead><tr><th>Today</th><th>With Bull Force</th></tr></thead>
+        <tbody>
+          <tr><td>A guard doesn't turn up, and the client finds out first.</td><td>The supervisor is alerted 15 minutes after shift start.</td></tr>
+          <tr><td>The office phones every guard to take attendance.</td><td>Each guard gives one free missed call.</td></tr>
+          <tr><td>Registers are retyped into Excel, and payday brings arguments.</td><td>Salary comes straight from attendance, with payslips by SMS.</td></tr>
+          <tr><td>Clients dispute attendance, cut bills and pay late.</td><td>Every invoice carries check-in proof, with reminders for late payers.</td></tr>
+          <tr><td>Nobody can see which site is losing money.</td><td>Profit is worked out for each site, after relievers and overtime.</td></tr>
+          <tr><td>Verification, training and PSARA dates slip by.</td><td>Alerts arrive before anything expires.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section tint" id="how">
+    <div class="wrap">
+      <h2>How a no-show is handled</h2>
+      <p class="sub">One evening, from shift start to a filled post. Choose a time to see what arrives.</p>
+      <div class="demo">
+        <div class="steps" role="tablist" aria-label="No-show steps">
+          <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><b>8:02</b><span>Check-in<small>Missed call at shift start</small></span></button>
+          <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>8:15</b><span>Alert<small>No check-in for 15 minutes</small></span></button>
+          <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><b>8:16</b><span>Replace<small>First to accept gets the shift</small></span></button>
+          <button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><b>8:22</b><span>Record<small>Logged for pay and billing</small></span></button>
+        </div>
+        <div class="screen">
+          <div role="tabpanel" id="p1" aria-labelledby="t1">
+            <p class="who">Guard's basic phone</p>
+            <pre>SMS BULLFC
+--------------------
+Checked in
+Murugan
+Lakshmi Apartments
+Night shift 8:02 PM
+Have a safe shift.</pre>
+            <p>The guard gives a free missed call. Attendance is recorded with name and time, and an SMS confirms it.</p>
+          </div>
+          <div role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+            <p class="who">Supervisor's app · 8:15 PM</p>
+            <pre>NO-SHOW ALERT
+--------------------
+Arun not checked in
+Lakshmi Apartments
+8 PM shift, 15 min late
+Client not yet aware</pre>
+            <p>The supervisor is alerted before the client calls, with the nearest free guards already listed.</p>
+          </div>
+          <div role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+            <p class="who">Nearby free guards</p>
+            <pre>SMS BULLFC
+--------------------
+Extra shift?
+City Hospital, Gate 2
+Tonight 8 PM - 8 AM
+2.1 km from you
+Reply 1 = Yes
+Reply 2 = No</pre>
+            <p>One tap sends the request. The first guard to reply 1 is assigned.</p>
+          </div>
+          <div role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+            <p class="who">Owner and office</p>
+            <pre>REPLACEMENT LOGGED
+--------------------
+Kumar   Reliever
+Billable to client: Yes
+Arun    Absent
+Owner notified</pre>
+            <p>No register entry needed. The shift flows into the reliever's pay and the client's bill.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="day">
+    <div class="wrap">
+      <h2>From new guard to paid invoice</h2>
+      <p class="sub">Follow one guard, Murugan, through a month. Sample data.</p>
+      <div class="journey">
+        <div class="steps six" role="tablist" aria-label="Month steps"><button type="button" role="tab" id="j1" aria-controls="jp1" aria-selected="true"><b>1</b><span>Add the guard<small>Documents checked</small></span></button><button type="button" role="tab" id="j2" aria-controls="jp2" aria-selected="false" tabindex="-1"><b>2</b><span>Assign a site<small>Night shift</small></span></button><button type="button" role="tab" id="j3" aria-controls="jp3" aria-selected="false" tabindex="-1"><b>3</b><span>Check in<small>One missed call</small></span></button><button type="button" role="tab" id="j4" aria-controls="jp4" aria-selected="false" tabindex="-1"><b>4</b><span>Pay<small>Payslip by SMS</small></span></button><button type="button" role="tab" id="j5" aria-controls="jp5" aria-selected="false" tabindex="-1"><b>5</b><span>Bill the client<small>Proof attached</small></span></button><button type="button" role="tab" id="j6" aria-controls="jp6" aria-selected="false" tabindex="-1"><b>6</b><span>Get paid<small>Matched to invoice</small></span></button></div>
+        <div role="tabpanel" id="jp1" aria-labelledby="j1"><div class="sheet"><h3>Murugan K, new guard</h3><ul><li class="seq"><span>Aadhaar</span><b>Verified</b></li><li class="seq"><span>Police verification</span><b>Valid till Mar 2027</b></li><li class="seq"><span>PSARA training</span><b>Valid till Jun 2027</b></li><li class="seq"><span>Bank account</span><b>Verified</b></li></ul></div><p class="say">One profile per guard, with every document and its expiry date.</p></div><div role="tabpanel" id="jp2" aria-labelledby="j2" hidden><div class="sheet"><h3>Lakshmi Apartments, night shift</h3><ul><li class="seq"><span>Free on nights</span><b>Yes</b></li><li class="seq"><span>Documents</span><b>All valid</b></li><li class="seq"><span>SMS to Murugan</span><b>Site and shift time sent</b></li></ul><p><i class="tag ok seq">Assigned</i></p></div><p class="say">Only guards who are free and fully verified are suggested for a site.</p></div><div role="tabpanel" id="jp3" aria-labelledby="j3" hidden><div class="sheet"><h3>8:02 PM at the gate</h3><ul><li class="seq"><span>Murugan's basic phone</span><b>Missed call</b></li><li class="seq"><span>Call</span><b>Ends by itself, no charge</b></li><li class="seq"><span>Register</span><b>Name and time recorded</b></li></ul><p><i class="tag ok seq">Present</i></p></div><p class="say">No app and no data pack. The missed call is the attendance.</p></div><div role="tabpanel" id="jp4" aria-labelledby="j4" hidden><div class="sheet"><h3>Payslip, November</h3><ul><li class="seq"><span>Shifts</span><b>28</b></li><li class="seq"><span>Gross</span><b>Rs 18,200</b></li><li class="seq"><span>Advance</span><b>- Rs 2,000</b></li><li class="seq"><span>PF and ESI</span><b>- Rs 1,322</b></li><li class="seq"><span>Net pay</span><b>Rs 14,878</b></li></ul></div><p class="say">Salary is worked out from check-ins and sent to Murugan by SMS.</p></div><div role="tabpanel" id="jp5" aria-labelledby="j5" hidden><div class="sheet"><h3>Invoice, Lakshmi Apartments</h3><ul><li class="seq"><span>Guard-shifts</span><b>120</b></li><li class="seq"><span>Amount</span><b>Rs 72,000</b></li><li class="seq"><span>Check-in proof</span><b>Attached</b></li><li class="seq"><span>Tally</span><b>Ready to export</b></li></ul></div><div class="chat"><p class="chat-head">Client on WhatsApp</p><div class="msg seq">Good morning. Last night all 4 posts were covered.</div><div class="msg me seq">All OK, confirmed ✓</div><div class="msg me stars seq">★★★★★</div></div><p class="say">The same attendance makes the invoice, and the client's daily confirmations back it up.</p></div><div role="tabpanel" id="jp6" aria-labelledby="j6" hidden><div class="sheet"><h3>Payment received</h3><ul><li class="seq"><span>Invoice</span><b>Rs 72,000</b></li><li class="seq"><span>Bank or UPI receipt</span><b>Rs 72,000</b></li><li class="seq"><span>Matched</span><b>Automatically</b></li><li class="seq"><span>Reminder needed</span><b>No</b></li></ul><p><i class="tag ok seq">Paid</i></p></div><p class="say">An invoice shows as paid only when the money has arrived.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="features">
+    <div class="wrap">
+      <h2>One attendance record does the rest</h2>
+      <p class="sub">What is planned, grouped by the job it does.</p>
+      <dl class="index">
+        <div><dt>Attendance</dt><dd>Missed-call check-in, supervisor photo with location, and a live board of every site.</dd></div>
+        <div><dt>No-shows</dt><dd>An alert 15 minutes after shift start, the nearest free guards, and a one-tap SMS request.</dd></div>
+        <div><dt>Guards</dt><dd>Profiles with KYC documents, expiry alerts including PSARA, and staffing new sites by availability.</dd></div>
+        <div><dt>Clients</dt><dd>A daily WhatsApp confirmation, ratings, issue tickets and a monthly service report.</dd></div>
+        <div><dt>Salary</dt><dd>24-hour duty, overtime and advances, PF and ESI, and payslips by SMS.</dd></div>
+        <div><dt>Billing</dt><dd>Invoices made from attendance, with check-in proof attached and export to Tally.</dd></div>
+        <div><dt>Payments</dt><dd>Every contract in one place, bank and UPI receipts matched, and WhatsApp reminders.</dd></div>
+        <div><dt>Control</dt><dd>Profit for each site, incident records with photos, and reports you can export.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section dark" id="people">
+    <div class="wrap">
+      <h2>Each person uses what they already have</h2>
+      <dl class="index roles">
+        <div><dt>Owner</dt><dd>Web dashboard and mobile alerts for every site, salary, invoice and payment.</dd></div>
+        <div><dt>Supervisor</dt><dd>An Android app to check in guards, fill gaps and record advances, leave and incidents.</dd></div>
+        <div><dt>Guard</dt><dd>Any basic phone, using missed calls and SMS. No app or data pack.</dd></div>
+        <div><dt>Client</dt><dd>A short WhatsApp message each morning to confirm, rate or report a problem.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap narrow">
+      <h2>Common questions</h2>
+      <details><summary>Do guards need a smartphone?</summary><p>No. A missed call from any basic phone records the shift, and replies come by SMS. Guards who have a smartphone can also check in with a selfie and location.</p></details>
+      <details><summary>Is Bull Force available today?</summary><p>It is being built with security agencies in Trichy. Screens on this site show the planned design with sample data. Pilot agencies get to try it first.</p></details>
+      <details><summary>Does it work with Tally?</summary><p>Salary and invoice entries are designed to export to Tally, so your accountant doesn't retype them.</p></details>
+      <details><summary>Who can see guard documents?</summary><p>Aadhaar and bank numbers are masked, and only the owner and admin can see full documents.</p></details>
+      <details><summary>What does the pilot include?</summary><p>One month on 2 to 3 of your sites, with setup done for you and pilot pricing.</p></details>
+    </div>
+  </section>
+
+  <section class="section tint" id="pilot">
+    <div class="wrap pilot">
+      <div>
+        <h2>Join the Bull Force pilot</h2>
+        <p>Try it on 2–3 of your sites for one month, with setup done for you and pilot pricing.</p>
+        <p id="direct" class="direct" hidden></p>
+      </div>
+      <form id="pilot-form">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Agency name<input name="agency" autocomplete="organization" required></label>
+        <label>Mobile number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ \-]{10,15}" title="10 to 15 digits" required></label>
+        <label>Number of guards
+          <select name="guards"><option>Under 50</option><option>50 to 200</option><option>200 to 500</option><option>Over 500</option></select>
+        </label>
+        <button class="btn" type="submit">Send request</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top">Bull <span>Force</span></a>
+    <p>Operations software for security agencies. Made in Trichy, Tamil Nadu.</p>
+    <p class="fine">Bull Force is in development. Screens and figures show the planned design with sample data.</p>
+  </div>
+</footer>
+
+<button type="button" class="play" id="play" hidden>Pause animations</button>
+<script src="script.js"></script>
+</body>
+</html>
