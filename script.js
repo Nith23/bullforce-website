@@ -1,7 +1,7 @@
-// Fill these in before putting the site online.
+// Where the request form goes.
 const CONTACT = {
   whatsapp: "", // country code + number, digits only, e.g. "91XXXXXXXXXX"
-  email: ""     // used only if whatsapp is empty
+  email: "info@bullforce.in"     // used only if whatsapp is empty
 };
 
 document.documentElement.classList.add("js");
@@ -50,7 +50,7 @@ for (const list of tabLists) {
 // Hero story: missing guard, reliever accepts, missed call covers the site
 const story = [
   { ok: 38, bad: 1, note: "Arun not checked in", tag: "Missing", cls: "bad" },
-  { ok: 38, bad: 1, note: "Kumar on the way", tag: "Sent", cls: "warn" },
+  { ok: 38, bad: 1, note: "Kumar on the way", tag: "Coming", cls: "warn" },
   { ok: 39, bad: 0, note: "Kumar, missed call 8:21", tag: "Covered", cls: "ok" }
 ];
 const screens = [...document.querySelectorAll("[data-state]")];
@@ -109,8 +109,8 @@ every(3, document.querySelector(".live"), () => showStep((step + 1) % story.leng
 const feed = [
   "Murugan at Lakshmi Apartments, missed call 8:02",
   "Ravi at KK Nagar Textiles, missed call 7:58",
-  "Airport Road Warehouse, group photo 7:58",
-  "Selvam at City Hospital, selfie 8:01",
+  "Airport Road Warehouse, marked by supervisor 7:58",
+  "Selvam at City Hospital, app 8:01",
   "Prakash at Green Park Villas, missed call 8:04"
 ];
 let feedAt = 0;
@@ -152,7 +152,7 @@ every(0.5, journey, () => {
   }
 });
 
-// Pilot form: a static site has no server, so the request opens in WhatsApp or email.
+// Request form: a static site has no server, so the request opens in WhatsApp or email.
 const form = document.getElementById("pilot-form");
 const statusLine = document.getElementById("form-status");
 
@@ -169,7 +169,7 @@ form.addEventListener("submit", (e) => {
   e.preventDefault();
   const data = new FormData(form);
   const message = [
-    "I'd like to join the Bull Force pilot.",
+    "I'd like a demo of Bull Force.",
     `Name: ${data.get("name")}`,
     `Agency: ${data.get("agency")}`,
     `Mobile: ${data.get("phone")}`,
@@ -180,8 +180,8 @@ form.addEventListener("submit", (e) => {
     window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
     statusLine.textContent = "WhatsApp is opening. Press send there to finish your request.";
   } else if (CONTACT.email) {
-    location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent("Bull Force pilot request")}&body=${encodeURIComponent(message)}`;
-    statusLine.textContent = "Your email app is opening. Press send there to finish your request.";
+    location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent("Bull Force demo request")}&body=${encodeURIComponent(message)}`;
+    statusLine.textContent = `Your email app is opening. Press send there to finish. Nothing opened? Write to ${CONTACT.email}.`;
   } else {
     statusLine.textContent = "Your request was not sent: contact details have not been set up on this site yet.";
   }
